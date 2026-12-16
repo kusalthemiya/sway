@@ -1,0 +1,24 @@
+[[mgr.prepend_keymap]]
+on = "M"
+run = "plugin mount"
+desc = "Mount manager"
+
+[[mgr.prepend_keymap]]
+on = "Z"
+run = 'shell --block -- 7z a -tzip %h.zip %h'
+desc = "Compress to ZIP"
+
+[[mgr.prepend_keymap]]
+on = "U"
+run = 'shell --block -- 7z x -aou "-o*" %h'
+desc = "Extract archive into folder"
+
+[[mgr.prepend_keymap]]
+on = ["z", "7"]
+run = 'shell --block -- 7z a %h.7z %h'
+desc = "Compress to 7z"
+
+[[mgr.prepend_keymap]]
+on = ["z", "t"]
+run = 'shell --block -- 7z t %h'
+desc = "Test archive integrity"

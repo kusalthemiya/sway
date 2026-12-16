@@ -1,0 +1,8 @@
+fish/fish_variables
+.env
+.env.*
+*.log
+*.bak
+*.swp
+*.pem
+*.key

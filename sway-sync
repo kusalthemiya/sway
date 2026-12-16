@@ -1,0 +1,11 @@
+#!/bin/bash
+
+set -e
+
+rsync -av ~/.config/{fastfetch,fish,foot,fuzzel,mako,nvim,sway,swaylock,wallpaper,waybar,yazi,starship.toml} $HOME/.local/bin/sway-sync ~/sway/
+
+cd ~/sway
+
+git add .
+git diff --cached --quiet || git commit -m "Update dotfiles"
+git push origin main
